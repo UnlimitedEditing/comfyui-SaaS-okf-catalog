@@ -15,7 +15,7 @@ An Open Knowledge Format (OKF) specification and knowledge catalog for agentic A
 | **[KI-002](catalog/KI-002-concept-mapping-staging.md)** | Model Staging & Offline Loading Rules | Pre-downloading model weights via `concept_mapping` and mandatory `os.path.isfile()` checks in custom nodes to prevent container timeouts. |
 | **[KI-003](catalog/KI-003-field-mapping-slots.md)** | Field Mapping & Parameter Indexing | Connecting Graydient UI slots to node parameters; primitive widget indexing rules (`widgets_values` vs socket links). |
 | **[KI-004](catalog/KI-004-decoupled-node-patterns.md)** | Decoupled Node Patterns | Monolithic node refactoring pattern: `ModelLoader` (memory cache) + `Sampler` (inference). |
-| **[KI-005](catalog/KI-005-saas-execution-constraints.md)** | SaaS Constraints, VRAM & Timeout Budgets | ~380s timeout budget, VRAM limits (24GB RTX 4090 / 32GB RTX 5090), and DynamicVRAM (`comfy-aimdo`). |
+| **[KI-005](catalog/KI-005-saas-execution-constraints.md)** | SaaS Constraints, VRAM & Timeout Budgets | ~180s ComfyUI run-time budget (startup/downloads not counted), VRAM limits (24GB RTX 4090 / 32GB RTX 5090), and DynamicVRAM (`comfy-aimdo`). |
 | **[KI-006](catalog/KI-006-audio-generation-standards.md)** | Audio Generation Standards | AudioLDM, Higgs, and MisoTTS audio pipeline standards with scipy 48kHz polyphase resampling. |
 
 ---
