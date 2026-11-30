@@ -1,9 +1,9 @@
-# ComfyUI & Graydient SaaS Workflow Engineering OKF Catalog
+# ComfyUI & SaaS Workflow Engineering OKF Catalog
 
 [![OKF Specification Standard](https://img.shields.io/badge/OKF-v1.0.0-blue.svg)](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-An Open Knowledge Format (OKF) specification and knowledge catalog for agentic AI coders and human developers building, decoupling, and deploying **ComfyUI workflows** on the **Graydient SaaS platform** via single-file Backup/Restore JSON artifacts (`GraydientWorkflow-*.json`).
+An Open Knowledge Format (OKF) specification and knowledge catalog for agentic AI coders and human developers building, decoupling, and deploying **ComfyUI workflows** on the **SaaS platform** via single-file Backup/Restore JSON artifacts.
 
 ---
 
